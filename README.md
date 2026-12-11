@@ -6,10 +6,10 @@
 
 <div align="center">
   <p>
-    <img width="48%" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pradness&theme=github_dark&exclude=JavaScript,Jupyter%20Notebook,HTML,TypeScript,CSS" alt="Top Languages by Repo" />
-    <img width="48%" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pradness&theme=github_dark&exclude=JavaScript,Jupyter%20Notebook,HTML,TypeScript,CSS" alt="Top Languages by Commit" />
-    <img width="48%" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=pradness&theme=github_dark" alt="Stats" />
-    <img width="48%" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pradness&theme=github_dark&utcOffset=8" alt="Commits per day hour" />
+    <img width="40%" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pradness&theme=github_dark&exclude=JavaScript,Jupyter%20Notebook,HTML,TypeScript,CSS" alt="Top Languages by Repo" />
+    <img width="40%" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pradness&theme=github_dark&exclude=JavaScript,Jupyter%20Notebook,HTML,TypeScript,CSS" alt="Top Languages by Commit" />
+    <img width="40%" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=pradness&theme=github_dark" alt="Stats" />
+    <img width="40%" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pradness&theme=github_dark&utcOffset=8" alt="Commits per day hour" />
   </p>
 </div>
 
